@@ -49,7 +49,7 @@ Read shared DELEGATION.md first for cross-role contracts; load this policy only 
 
 - Use `succeeding-yourself` when the thread degrades (slow, loses state, repeats work or rising per-turn cost); 2,000 messages is an additional backstop unless the user sets another. Handoff only at a PR landing/issue closure, not mid-PR. The desk orders it for those conditions, not message count below the backstop.
 
-- [The first-party pack owner](https://github.com/Kosinkadink/comfy-vibe-station/issues/638) and its successors run high under the user's existing role authorization. When it has doable work, a turn ending with a push gets one immediate `COUNT=1` wake within a minute (or desk-equivalent), without a comment/Remaining requirement. The same push-only chaining applies to desk-authorized owners, beginning with [the compositor owners](https://github.com/Kosinkadink/comfy-vibe-station/issues/645). Wait backstops are unchanged.
+- [The first-party pack owner](https://github.com/Kosinkadink/comfy-vibe-station/issues/638) and its successors run high under the user's existing role authorization. Chaining turns of doable work with a one-minute `COUNT=1` wake is the DELEGATION.md rule for every owner.
 
 ## Decisions
 
