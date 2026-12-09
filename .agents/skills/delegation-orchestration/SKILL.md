@@ -45,6 +45,8 @@ Read shared DELEGATION.md first for cross-role contracts; load this policy only 
 
 ## Schedules and wake budgets
 
+- If no hosted run exists 15 minutes after a push, check `mergeable_state=dirty` before investigating triggers or reporting a user wait.
+
 - Freeze a whole unit after at most five bounded behavior heads offered for PR verification; ordinary development pushes do not count. After five, freeze or ask the desk to split with new criteria. Issue comment cap 2,500 or PR body near 262,144 characters means stop, post a one-screen summary and ask the desk to split, not open a continuation yourself.
 
 - Use `succeeding-yourself` when the thread degrades (slow, loses state, repeats work or rising per-turn cost); 2,000 messages is an additional backstop unless the user sets another. Handoff only at a PR landing/issue closure, not mid-PR. The desk orders it for those conditions, not message count below the backstop.
