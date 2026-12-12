@@ -45,6 +45,8 @@ Read shared DELEGATION.md first for cross-role contracts; load this policy only 
 
 ## Schedules and wake budgets
 
+- Hold the 10-minute self-wake from shared Schedules and wake budgets whenever the issue has unfinished work, and set it before ending every turn. At each wake, work on the first item you can do; never sit idle for hosted checks or a verdict while another item can move. Give commissioned workers, helpers and verifiers the same wake until they report back.
+
 - If no hosted run exists 15 minutes after a push, check `mergeable_state=dirty` before investigating triggers or reporting a user wait.
 
 - Freeze a whole unit after at most five bounded behavior heads offered for PR verification; ordinary development pushes do not count. After five, freeze or ask the desk to split with new criteria. Issue comment cap 2,500 or PR body near 262,144 characters means stop, post a one-screen summary and ask the desk to split, not open a continuation yourself.
