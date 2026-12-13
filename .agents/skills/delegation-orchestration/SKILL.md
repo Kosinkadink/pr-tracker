@@ -25,6 +25,8 @@ Read shared DELEGATION.md first for cross-role contracts; load this policy only 
 
 - Shared-file claims are not posted; mention overlap once in the plan or ask the integrator to sequence landings. Maintain one edited progress table on the issue, with at most one short progress comment daily or when blocked, not per push. Every posted status row/comment has `Remaining:` naming unmet acceptance bullets by number, measured scope and next item (registry: `N absent / M differing of K`).
 
+- Build the whole issue before offering it: prove each piece with local checks and go straight on to the next, then offer the finished work for hosted checks and a verdict once. Offer a finished part earlier only when another owner needs it (user ruling 2026-12-13 on Q109, comfy-vibe-station#2471 comment 7665650522; a trial). While a head of yours is frozen, keep building on a second branch started from that head; push nothing to the frozen branch, and after it lands move the second branch with `git rebase --onto origin/<target> <frozen head>`.
+
 - Verify: development pushes have no per-push gates or receipts. Run touched tests while developing; once offering a head for landing, run applicable format/lint/types, hosted checks and a fresh low no-carry verifier concurrently (no verifier for Opus, Astra or Fable owners; see "Verdicts and carries"). Mark the PR ready for review in the freeze turn; return it to draft on resumed development. No freeze receipt or full-validation dispatch is needed. Repository "before any commit" checks mean before freeze. Commission the verifier immediately on the pushed frozen head, without waiting for GPU/numerical evidence. Every smoke/packet wrapper is tracked in a Kosinkadink repository and its exact head is on the issue. See "Testing and CI" for gates and "Verdicts and carries" for verdicts.
 
 ## Testing and CI
@@ -45,7 +47,7 @@ Read shared DELEGATION.md first for cross-role contracts; load this policy only 
 
 ## Schedules and wake budgets
 
-- Hold the 10-minute self-wake from shared Schedules and wake budgets whenever the issue has unfinished work, and set it before ending every turn. At each wake, work on the first item you can do; never sit idle for hosted checks or a verdict while another item can move. Give commissioned workers, helpers and verifiers the same wake until they report back.
+- Hold the 10-minute self-wake from shared Schedules and wake budgets whenever the issue has unfinished work, and set it before ending every turn. At each wake, work on the first item you can do; never sit idle for hosted checks or a verdict while another item can move. End a turn to wait for a check or verdict only when nothing in the issue is left to build. Give commissioned workers, helpers and verifiers the same wake until they report back.
 
 - If no hosted run exists 15 minutes after a push, check `mergeable_state=dirty` before investigating triggers or reporting a user wait.
 
